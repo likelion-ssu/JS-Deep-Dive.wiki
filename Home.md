@@ -9,10 +9,11 @@
 - 파일 제목 : `00_띄어쓰기앞-띄어쓰기뒤.md`
     - ex) `03_자바스크립트-개발환경과-실행방법.md`
 - 챕터명 : `# 04. 변수 (header1)`
-    - 중제목 : `## 4.1 변수란 (header2)`
+    - 중제목 : `## 📌 4.1 변수란 (header2)`
         - 소제목 : `### 변수..란 (header3)`
+- 이미지 첨부 : 첨부된 이미지 아래에 [image reference]()  
     
-    → 이모지는 자유! 헤더는 유동적으로 가져가도 됨!
+    → 이모지는 자유!(단, 중제목은 📌로 통일) 헤더는 유동적으로 가져가도 됨!
     
 - 종결어미 : ~이다. or ~다.
 
@@ -37,7 +38,7 @@
 
 ### 5️⃣ Merge Rules
 
-- merge : 회의 시간에 진행 (미리 수정 완료했다면 미리 merge 가능!)
+- merge : 매주 `화 22:00`까지 code review 반영 & merge (미리 수정 완료했다면 미리 merge 가능!)
     - merge 조건(3인 이상 approve) 충족 시 미리 머지 가능
     - closed 된 PR에는 리뷰 달지 않아도 ok!
 - main [README.md](http://README.md) Linking : merge 이후 main 브랜치의 파일 경로 table에 연결
